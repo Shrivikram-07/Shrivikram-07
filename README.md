@@ -52,9 +52,7 @@ Building real-world applications, exploring AI, and solving problems through cod
 
 | Project | Description |
 |---|---|
-| [My Portfolio](https://github.com/Shrivikram-07/My_Portfolio) | Personal developer portfolio |
 | [LeetCode Tracker](https://github.com/Shrivikram-07/Leetcode-Tracker) | Full-stack coding progress tracker |
-| [Hospital Management System](https://github.com/Shrivikram-07/Hospital-Management-System) | Hospital management application |
 | [Virtual Memory Management](https://github.com/Shrivikram-07/virtual-memory-management-system) | Operating systems concept implementation |
 
 ---
